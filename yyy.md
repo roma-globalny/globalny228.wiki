@@ -810,3 +810,6 @@ SMB обладает расширенным функционалом, котор
 Монтирование папки на BR-SRB(network admin):
 
 Монтирование папки на BR-SRV(branch admin):
+
+https://github.com/shiraorie/demo2024/wiki
+
