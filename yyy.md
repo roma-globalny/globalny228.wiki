@@ -813,3 +813,6 @@ SMB обладает расширенным функционалом, котор
 
 https://github.com/shiraorie/demo2024/wiki
 
+
+![image](https://github.com/roma-globalny/globalny228/assets/171700965/62d66451-e488-4d31-a0f2-9b98d6da8671)
+
