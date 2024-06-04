@@ -1,4 +1,9 @@
 
+![image](https://github.com/roma-globalny/globalny228/assets/171700965/754c6bd7-fed7-4b77-9f9f-786792220d2f)
+
+![image](https://github.com/roma-globalny/globalny228/assets/171700965/31fa2ec3-68a4-49d5-a07b-be00a90ae496)
+
+
 Отчет по демо:
 
 
